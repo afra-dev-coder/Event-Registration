@@ -1,0 +1,251 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ----------- Navbar ----------- */
+.navbar {
+  background-color: #fff4e6; 
+  padding: 10px 0;
+}
+
+.navbar-brand span {
+  color: #b22222; 
+  font-size: 1.4rem;
+}
+
+.nav-link {
+  color: #5a3e2b; 
+  margin: 0 10px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #b22222 ;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='brown' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+.me-2{
+  background-color: transparent;
+  mix-blend-mode: multiply;
+}
+
+/* ----------- Hero Section ----------- */
+.Hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 60px 8%;
+  position: relative;
+  overflow: hidden;
+  background-color: transparent;
+}
+
+.hero-text {
+  flex: 1 1 400px;
+  max-width: 500px;
+  z-index: 2;
+  margin-right: 80px;
+}
+
+.hero-text h2 {
+  font-size: 2.3rem;
+  color: #b22222;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.hero-text p {
+  color: #5a3e2b;
+  font-size: 1rem;
+  margin-bottom: 25px;
+}
+
+.btn-rgs {
+  background-color: #b22222;
+  color: #fff;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-rgs:hover {
+  background-color: #8b1a1a;
+  transform: scale(1.05);
+}
+
+.Hero::after {
+  content: "";
+  flex: 1 1 300px;
+  height: 420px;
+  background-image: url("./images/laptopgirl.jpg");
+  background-size: contain;
+  border-radius: 0;
+  z-index: 1;
+  background-repeat: no-repeat;
+}
+
+/* ----------- About Section ----------- */
+.about {
+  background-color: #fff;
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.about-us h3 {
+  
+   color: #b22222;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+  background-color: rgba(255, 255, 255, 0.8); 
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 10px;
+}
+
+.about-us p {
+  color: #5a3e2b;
+  font-size: 1rem;
+  max-width: 700px;
+  margin: 0 auto 20px;
+}
+
+.event-info h4,
+.event-info p {
+  color: #5a3e2b;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.event-info i {
+  color: #b22222;
+  margin-right: 8px;
+}
+
+.event-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 70px 8%;
+  color:#5a3e2b;
+  background-color: #fff;
+  position: relative;
+}
+.event-heading {
+  width: 100%;
+  color: #b22222;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  font-weight: 700;
+  text-align: left;
+  background-color: rgba(255, 255, 255, 0.8);
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 10px;
+  position: relative;
+  z-index: 2;
+}
+
+.detail-box {
+  flex: 1 1 50%;
+  text-align: left;
+  padding-right: 50px;
+}
+.event-details::after {
+  content: "";
+  flex: 1 1 400px;
+  width: 420px;
+  height: 400px;
+  background-image: url("./images/speaker.jpg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: right;
+
+}
+.detail-box {
+  flex: 1 1 500px;
+  text-align: left;
+  padding-right: 50px;
+}
+.event-details h3 {
+  color: #b22222;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+  background-color: rgba(255, 255, 255, 0.8); 
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 10px;
+}
+
+.detail-box h5 {
+  color: #b22222;
+  font-size: 1.3rem;
+  margin-top: 20px;
+}
+
+.detail-box p {
+  color: #5a3e2b;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.detail-box i {
+  margin-right: 8px;
+  color: #b22222;
+}
+
+@media (max-width: 992px) {
+  .Hero {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .Hero::after {
+    background-position: center;
+    width: 100%;
+    height: 300px;
+    margin-bottom: 30px;
+  }
+
+  .hero-text h2 {
+    font-size: 2rem;
+  }
+
+  .navbar-nav {
+    background: transparent;
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .nav-link {
+    text-align: center;
+    display: block;
+    margin: 8px 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-text h2 {
+    font-size: 1.6rem;
+  }
+
+  .btn-rgs {
+    padding: 10px 22px;
+  }
+}
+ 
